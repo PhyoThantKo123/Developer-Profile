@@ -1,0 +1,143 @@
+/* start banner  */
+
+.banner {
+    width: 100%;
+    background-color: var(--primary-color);
+    padding: 100px 0px;
+}
+
+.banner .banner-content {
+    width: 80%;
+}
+
+/* end banner  */
+
+/* start experience  */
+
+.experience {
+    width: 100%;
+    padding: 50px 0px;
+}
+
+.experience .card {
+    border-left: 5px solid var(--primary-color);
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s;
+}
+
+.experience .card .card-title {
+    color: var(--primary-color);
+    transition: all .3s;
+}
+
+.experience .card:hover {
+    transform: translateY(-10px);
+    border-left: 5px solid var(--secondary-color);
+}
+
+.experience .card:hover .card-title {
+    color: var(--secondary-color);
+}
+
+.experience .card-body {
+    padding: 30px;
+}
+
+/* end experience  */
+
+
+/* start community */
+
+.community {
+    width: 100%;
+    background-color: var(--primary-color);
+    padding: 50px 0px;
+}
+
+.community .engagement-card {
+    height: 100%;
+    border: none;
+    border-radius: 15px;
+    background: #faf9f9;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.community .engagement-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+.community .engagement-card .icon-box {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.community .engagement-card .icon-box img{
+    width: 100%;
+    height: 100%;
+}
+
+
+.community .engagement-card  .links {
+    font-size: 18px;
+}
+
+/* end community */
+
+/* start contact  */
+
+.contact {
+    width: 100%;
+    padding: 50px 0px;
+    background-color: #f4f4f4;
+}
+
+.contact .msg {
+    height: 100%;
+    resize: none;
+}
+
+/* end contact  */
+
+/* start project  */
+
+.projects {
+    width: 100%;
+    padding: 50px 0px;
+}
+
+.projects .nav {
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.projects .nav .nav-link {
+    color: #000;
+}
+
+.projects .nav .nav-link.active {
+    background-color: transparent;
+    color: var(--primary-color);
+}
+
+.projects .project-card .img-content {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+
+.projects .project-card .img-content img {
+    width: 100%;
+    height: 100%;
+}
+
+/* end project */
+

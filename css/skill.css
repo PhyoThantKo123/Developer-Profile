@@ -1,0 +1,191 @@
+/* start banner  */
+
+.banner {
+    width: 100%;
+    height: 520px;
+    background-image: url('../Images/skill_banner.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.banner .banner-content {
+    background-color: rgba(255, 255, 255, 0.685);
+    text-align: center;
+    padding: 10px 20px;
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+    border-left: 10px solid var(--secondary-color);
+}
+
+.banner .banner-content *{
+    position: relative;
+    z-index: 2;
+    transition: all 0.5s ease-in-out;
+}
+
+.banner .banner-content h1 {
+    color: var(--primary-color);
+}
+
+.banner .banner-content p {
+    width: 75%;
+    color: #000;
+}
+
+.banner .banner-content .line {
+    width: 100px;
+    height: 4px;
+    background-color: var(--primary-color);
+}
+
+.banner .banner-content::after {
+    content: '';
+    width: 100%;
+    height: 100%;
+    background-color: var(--secondary-color);
+    position: absolute;
+    left: -200%;
+    top: 0;
+    transform: scale(2) skew(-30deg);
+    transition: all 0.5s ease-in-out;
+    z-index: 1;
+}
+
+.banner .banner-content:hover::after {
+    left: 0%;
+}
+
+.banner .banner-content:hover h1,
+.banner .banner-content:hover p {
+    color: #fff !important;
+}
+
+.banner .banner-content:hover .line {
+    background-color: #fff !important;
+}
+
+/* end banner  */
+
+/* start core lanugae  */
+
+.core-language {
+    width: 100%;
+    padding: 50px 0px;
+}
+
+.core-language .design-core-language {
+    background-color: #ffffff;
+    border: 1px solid #ced4da;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.core-language .text-html {
+    color: #e44d26;
+}
+
+.core-language .text-css {
+    color: #264de4;
+}
+
+.core-language .text-js {
+    color: #f7df1e;
+}
+
+/* end core lanuguage  */
+
+/* start framework  */
+
+.framework {
+    background-color: #f4f4f4;
+    padding: 50px 0px;
+}
+
+.framework .framework-card {
+    border-top-width: 4px !important;
+    background-color: #ffffff;
+}
+
+/* end framework  */
+
+/* start development  */
+
+.development {
+    width: 100%;
+    padding: 50px 0px;
+}
+
+.development .dev-content h2 {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.development .design-practice-card {
+    background-color: white;
+    border: 1px solid  var(--primary-color);
+    border-left: 5px solid  var(--primary-color);
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.development .design-practice-card h2 {
+    color: var(--primary-color);
+}
+
+.development .design-practice-card .icon-medium {
+    font-size: 32px;
+    margin-bottom: 8px;
+    color: var(--primary-color);
+    /* Warning yellow icon */
+}
+
+.development .design-practice-card:hover {
+    border: 1px solid  var(--secondary-color);
+    border-left: 5px solid var(--secondary-color);
+}
+
+.development .design-practice-card:hover .icon-medium {
+    color: var(--secondary-color);
+}
+
+.development .design-practice-card:hover h2 {
+    color: var(--secondary-color);
+}
+
+
+/* end development  */
+
+/* start hosting  */
+
+.hosting {
+    width: 100%;
+    background-image: url('../Images/hosing.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 50px 0px;
+}
+
+.hosting .design-quality-card {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 24px;
+    text-align: center;
+}
+
+.hosting .design-quality-card .floating-header {
+    padding: 20px;
+    background-color: var(--secondary-color);
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+
+/* end hosting  */

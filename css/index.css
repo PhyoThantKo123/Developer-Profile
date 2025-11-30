@@ -1,0 +1,578 @@
+.navbar-toggler {
+    border: 1px solid #fff;
+    color: #fff;
+}
+
+.navbar-toggler.active {
+    border: 1px solid #000;
+    color: #000;
+}
+
+
+
+/* start banner  */
+
+.banner {
+    position: relative;
+    overflow: hidden;
+}
+
+.banner .container-fluid {
+    height: 100%;
+    position: absolute;
+    top: 0%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+}
+
+.banner .banner-content {
+    width: 30%;
+    letter-spacing: 1.5px;
+    position: absolute;
+    top: 50%;
+    left:  90px;
+    transform: translateY(-50%);
+}
+
+.banner .banner-content h2{
+    letter-spacing: 2px;
+    font-size: 30px;
+    color: var(--primary-color);
+}
+
+.banner .banner-content p{
+    font-size: 13px;
+}
+
+.banner .banner-bg {
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, .4);
+    transform: skewX(-14deg);
+    position: absolute;
+    top: 0;
+    right: 50%;
+    z-index: 1;
+}
+
+.banner .carousel .carousel-inner .carousel-item {
+    width: 100%;
+    height: 600px; 
+}
+
+.banner .carousel .carousel-inner .carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+.banner .carousel .carousel-indicators {
+    gap: 20px;
+    z-index: 3;
+}
+
+.banner .carousel .carousel-indicators button {
+    width: 10px;
+    height: 10px;
+    background-color: var(--primary-color);
+    border-radius: 50%;
+}
+
+/* end banner  */
+
+
+/* start aboutme  */
+
+.aboutme {
+    padding-top: 100px;
+}
+
+.aboutme .row {
+    margin-bottom: 50px;
+}
+
+.aboutme .circle-col {
+    position: relative;
+}
+
+.aboutme .circle-col .aboutme-img1 {
+    width: 100%;
+    aspect-ratio: 1 / 1; 
+    border-radius: 50%; 
+    overflow: hidden;  
+}
+
+.aboutme .circle-col img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.aboutme .circle-col .aboutme-img2 {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;   
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    overflow: hidden;
+}
+
+.aboutme .right-col {
+    padding: 50px 30px;
+}
+
+.aboutme .right-col h3 {
+    font-size: 75px;
+    color: var(--primary-color);
+    position: relative;
+    right: 30%;
+    
+}
+
+.aboutme .right-col h3 span{
+    text-shadow: -1px 4px 2px #999;
+}
+
+.aboutme .line {
+    width: 45%;
+    height: 2px;
+    background-color: #6d46b0;
+}
+
+.aboutme .middle {
+    width: 10%;
+}
+
+.aboutme .mini-ball {
+    width: 10px;
+    height: 10px;
+    background-color: #6d46b0;
+    border-radius: 50%;
+}
+
+.aboutme .large-ball {
+    width: 15px;
+    height: 15px;
+    background-color: #6d46b0;
+    border-radius: 50%;
+}
+
+/* end aboutme  */
+
+/*start myskill */
+
+.myskill {
+    width: 100%;
+    padding: 100px 0px;
+}
+
+.myskill .img-skill {
+    width: 70px;
+}
+
+.myskill .progress {
+    height: 10px;
+}
+
+/*end myskill */
+
+/*start experience*/
+
+.experience {
+    width: 100%;
+    padding: 50px 0px;
+    background-color: #f4f4f4;
+}
+
+.experience .card {
+    border: 0;
+    background: transparent;
+}
+
+.experience .card  .card-content {
+    letter-spacing: 1.5px;
+}
+
+.experience .card .card-content .img-box {
+    width: 100%;
+    height: 240px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.experience .card .card-content .img-box img {
+    width: 100%;
+    height: 100%;
+}
+
+.experience .card .card-content .years {
+    font-size: 12px;
+}
+
+.experience .card .card-content h5 {
+    font-size: 16px;
+    color: var(--primary-color);
+}
+
+.experience .card .card-content .companies {
+    font-size: 13px;
+}
+
+/*end experience */
+
+
+
+/* start ip  */
+@media screen and (max-width: 1200px) and (min-width:768px) {
+
+
+    /* start banner  */
+
+    .banner .container-fluid {
+        width: 80%;
+        height: 100%;
+        top: 0%;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .banner .banner-content {
+        width: 40%;
+        letter-spacing: 0.125vw;
+        top: 50%;
+        left: 0;
+        transform: translateY(-50%);
+    }
+
+    .banner .banner-content h2{
+        letter-spacing: 0.167vw;
+        font-size: 2.5vw;
+    }
+
+    .banner .banner-content p{
+        font-size: 1.083vw;
+    }
+
+    .banner .banner-bg {
+        width: 100%;
+        height: 100%;
+        transform: skewX(-14deg);
+        position: absolute;
+        top: 0;
+        right: 50%;
+        z-index: 1;
+    }
+
+    .banner .carousel .carousel-inner .carousel-item {
+        width: 100%;
+        height: 50vw; 
+    }
+
+    .banner .carousel .carousel-inner .carousel-item img {
+        width: 100%;
+        height: 100%;
+    }
+
+    .banner .carousel .carousel-indicators {
+        gap: 1.667vw;
+        z-index: 3;
+    }
+
+    .banner .carousel .carousel-indicators button {
+        width: 0.833vw;
+        height: 0.833vw;
+        border-radius: 50%;
+    }
+
+    /* end banner  */
+
+
+    /* start aboutme  */
+
+    .aboutme {
+        padding-top: 8.333vw;
+    }
+
+    .aboutme .row {
+        margin-bottom: 4.167vw;
+    }
+
+
+    .aboutme .circle-col .aboutme-img1 {
+        width: 100%;
+        aspect-ratio: 1 / 1; 
+        border-radius: 50%; 
+    }
+
+    .aboutme .circle-col img{
+        width: 100%;
+        height: 100%;
+    }
+
+    .aboutme .circle-col .aboutme-img2 {
+        width: 10vw;
+        height: 10vw;
+        border-radius: 50%;   
+        position: absolute;
+        bottom: 10%;
+        right: 5%;
+        overflow: hidden;
+    }
+
+    .aboutme .right-col {
+        padding: 4.167vw 2.5vw;
+    }
+
+    .aboutme .right-col h3 {
+        font-size: 5.833vw;
+        right: 25%;
+    }
+
+    .aboutme .right-col h3 span{
+        text-shadow: -0.083vw 0.333vw 0.167vw #999;
+    }
+
+    .aboutme .line {
+        width: 45%;
+        height: 0.167vw;
+    }
+
+    .aboutme .middle {
+        width: 10%;
+    }
+
+    .aboutme .mini-ball {
+        width: 0.833vw;
+        height: 0.833vw;
+    }
+
+    .aboutme .large-ball {
+        width: 1.25vw;
+        height: 1.25vw;
+    }
+
+    /* end aboutme  */
+
+    
+    /*start myskill */
+
+    .myskill {
+        width: 100%;
+        padding: 8.333vw 0vw;
+    }
+
+    .myskill .img-skill {
+        width: 5.833vw;
+    }
+
+    .myskill .progress {
+        height: 0.833vw;
+    }
+
+    /*end myskill */
+
+    /*start experience*/
+
+    .experience {
+        width: 100%;
+        padding: 4.167vw 0vw;
+    }
+
+    .experience .card  .card-content {
+        letter-spacing: 0.125vw;
+    }
+
+    .experience .card .card-content .img-box {
+        width: 100%;
+        height: 20vw;
+        border-radius: 0.833vw;
+    }
+
+    .experience .card .card-content .img-box img {
+        width: 100%;
+        height: 100%;
+    }
+
+    .experience .card .card-content .years {
+        font-size: 1vw;
+    }
+
+    .experience .card .card-content h5 {
+        font-size: 1.167vw;
+    }
+
+    .experience .card .card-content .companies {
+        font-size: 1.083vw;
+    }
+
+    /*end experience */
+
+}
+
+
+/* start mobile  */
+@media screen and (max-width: 767px) {
+
+   
+    /* start banner  */
+
+    .banner .container-fluid {
+        width: 90%;
+        height: 100%;
+        top: 0%;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .banner .banner-content {
+        width: 60%;
+        letter-spacing: 0.196vw;
+        top: 50%;
+        left: 0;
+        transform: translateY(-50%);
+    }
+
+    .banner .banner-content h2{
+        letter-spacing: 0.261vw;
+        font-size: 3.911vw;
+    }
+
+    .banner .banner-content p{
+        font-size: 1.695vw;
+    }
+
+    .banner .banner-bg {
+        width: 100%;
+        height: 100%;
+        transform: skewX(-25deg);
+        position: absolute;
+        top: 0;
+        right: 40%;
+        z-index: 1;
+    }
+
+    .banner .carousel .carousel-inner .carousel-item {
+        width: 100%;
+        height: 78.227vw; 
+    }
+
+    .banner .carousel .carousel-inner .carousel-item img {
+        width: 100%;
+        height: 100%;
+    }
+
+    .banner .carousel .carousel-indicators {
+        gap: 2.608vw;
+        z-index: 3;
+    }
+
+    .banner .carousel .carousel-indicators button {
+        width: 1.304vw;
+        height: 1.304vw;
+        border-radius: 50%;
+    }
+
+    /* end banner  */
+
+
+    /* start aboutme  */
+
+    .aboutme {
+        padding-top: 6.519vw;
+    }
+
+    .aboutme .row {
+        margin-bottom: 6.519vw;
+    }
+
+    .aboutme .right-col {
+        padding: 0;
+    }
+
+    .aboutme .right-col h3 {
+        font-size: 7.823vw;
+        right: 0%;
+    }
+
+    .aboutme .right-col h3 span{
+        text-shadow: -0.13vw 0.522vw 0.261vw #999;
+    }
+
+    .aboutme .line {
+        width: 45%;
+        height: 0.261vw;
+    }
+
+    .aboutme .middle {
+        width: 10%;
+    }
+
+    .aboutme .mini-ball {
+        width: 1.304vw;
+        height: 1.304vw;
+    }
+
+    .aboutme .large-ball {
+        width: 1.956vw;
+        height: 1.956vw;
+    }
+
+    /* end aboutme  */
+
+    
+    /*start myskill */
+
+    .myskill {
+        width: 100%;
+        padding: 6.519vw 0vw;
+    }
+
+    .myskill .img-skill {
+        width: 9.126vw;
+    }
+
+    .myskill .progress {
+        height: 1.304vw;
+    }
+
+    /*end myskill */
+
+    /*start experience*/
+
+    .experience {
+        width: 100%;
+        padding: 6.519vw 0vw;
+    }
+
+    .experience .card  .card-content {
+        letter-spacing: 0.196vw;
+    }
+
+    .experience .card .card-content .img-box {
+        width: 100%;
+        height: 31.291vw;
+        border-radius: 1.304vw;
+    }
+
+    .experience .card .card-content .img-box img {
+        width: 100%;
+        height: 100%;
+    }
+
+    .experience .card .card-content .years {
+        font-size: 1.565vw;
+    }
+
+    .experience .card .card-content h5 {
+        font-size: 1.825vw;
+    }
+
+    .experience .card .card-content .companies {
+        font-size: 1.695vw;
+    }
+
+    /*end experience */
+
+}
